@@ -26,5 +26,6 @@ app.UseAuthorization();
 app.MapControllers();
 app.MapCategoryEndpoints();
 app.MapExpenseEndPoint();
+app.MapUserEndPoint();
 
 app.Run();

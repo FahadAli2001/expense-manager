@@ -122,3 +122,4 @@
 /Users/Foresight/Documents/DotNetProjects/expense-manager/ExpensesApp/bin/Debug/net10.0/Swashbuckle.AspNetCore.Swagger.dll
 /Users/Foresight/Documents/DotNetProjects/expense-manager/ExpensesApp/bin/Debug/net10.0/Swashbuckle.AspNetCore.SwaggerGen.dll
 /Users/Foresight/Documents/DotNetProjects/expense-manager/ExpensesApp/bin/Debug/net10.0/Swashbuckle.AspNetCore.SwaggerUI.dll
+/Users/Foresight/Documents/DotNetProjects/expense-manager/ExpensesApp/obj/Debug/net10.0/ExpensesApp.sourcelink.json
