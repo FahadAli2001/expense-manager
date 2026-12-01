@@ -51,7 +51,7 @@ public static class ExpenseEndPoints
         });
 
 
-        group.MapPost("/", async (AppDbContext db, int id, CreateExpenseRequest request) =>
+        group.MapPost("/", async (AppDbContext db, CreateExpenseRequest request) =>
         {
             if (string.IsNullOrWhiteSpace(request.Title))
             {
